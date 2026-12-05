@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explora Quito - Destino Turístico de Ecuador</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,'Times New Roman',serif;background:#f7f5f0;color:#1b2432;line-height:1.7}
+header{background:#102038;padding:34px 20px 28px;text-align:center;border-bottom:2px solid #c8a951}
+header h1{color:#ecd898;font-size:32px;font-weight:normal;letter-spacing:1px;margin-bottom:18px}
+nav ul{list-style:none}
+nav li{display:inline-block;margin:4px}
+nav a{display:inline-block;text-decoration:none;font-family:Arial,sans-serif;background:transparent;color:#f3e5b5;padding:7px 14px;border-radius:4px;border:1px solid rgba(200,169,81,.65);font-size:13px;letter-spacing:.3px}
+nav a:hover{background:#c8a951;color:#102038}
+main{max-width:1120px;margin:36px auto;padding:0 22px}
+#presentacion{background:#ffffff;border:1px solid #e6dec8;border-top:3px solid #c8a951;border-radius:6px;padding:28px 30px;margin-bottom:38px}
+h2{color:#102038;font-size:24px;font-weight:normal;margin-bottom:14px;letter-spacing:.4px}
+#lugares-turisticos h2{padding-bottom:10px;border-bottom:1px solid #e2d7bc;margin-bottom:24px}
+p{font-family:Arial,sans-serif;color:#394352;font-size:15px;margin-bottom:14px}
+.grid-lugares{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:24px}
+article{background:#ffffff;border:1px solid #e6dec8;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+article img{width:100%;height:200px;object-fit:cover;display:block;border-bottom:1px solid #e6dec8}
+.cuerpo-card{padding:18px 20px 20px}
+article h3{color:#102038;font-size:19px;font-weight:normal;margin-bottom:10px}
+article p{font-size:14px;margin-bottom:16px}
+article a{display:inline-block;text-decoration:none;font-family:Arial,sans-serif;color:#102038;background:#f4ebd0;border:1px solid #c8a951;font-weight:bold;font-size:13px;padding:7px 14px;border-radius:4px}
+article a:hover{background:#c8a951;color:#102038}
+footer{background:#102038;color:#f7f5f0;text-align:center;padding:26px 18px;margin-top:44px;border-top:2px solid #c8a951}
+footer p{color:#e5cf8e;margin-bottom:6px;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>Explora Quito: Corazón de los Andes</h1>
+<nav aria-label="Navegación principal">
+<ul>
+<li><a href="pages/lugar1.html">Centro Histórico</a></li>
+<li><a href="pages/lugar2.html">Basílica del Voto Nacional</a></li>
+<li><a href="pages/lugar3.html">El Panecillo</a></li>
+<li><a href="pages/lugar4.html">Mitad del Mundo</a></li>
+<li><a href="pages/lugar5.html">TelefériQo</a></li>
+<li><a href="pages/lugar6.html">Parque Itchimbía</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<section id="presentacion">
+<h2>Quito, Ecuador</h2>
+<p>Quito es la capital del Ecuador y está ubicada en la cordillera de los Andes, en la provincia de Pichincha, a unos 2.850 metros sobre el nivel del mar.</p>
+<p>Se caracteriza por su clima templado de montaña, su centro histórico colonial declarado Patrimonio Cultural de la Humanidad y su cercanía a la línea ecuatorial, combinando historia, arquitectura, miradores y naturaleza.</p>
+</section>
+<section id="lugares-turisticos">
+<h2>Lugares turísticos</h2>
+<div class="grid-lugares">
+<article>
+<div>
+<img src="imgs/lugar1/img1.jpg" alt="Vista del Centro Histórico de Quito">
+<div class="cuerpo-card">
+<h3>Centro Histórico</h3>
+<p>Uno de los conjuntos históricos mejor conservados de América, con plazas tradicionales, calles empedradas, museos y templos coloniales llenos de historia.</p>
+<a href="pages/lugar1.html">Ver más</a>
+</div>
+</div>
+</article>
+<article>
+<div>
+<img src="imgs/lugar2/img1.jpg" alt="Basílica del Voto Nacional en Quito">
+<div class="cuerpo-card">
+<h3>Basílica del Voto Nacional</h3>
+<p>Templo de estilo neogótico emblemático de la ciudad, conocido por sus torres, vitrales y detalles escultóricos inspirados en la fauna del Ecuador.</p>
+<a href="pages/lugar2.html">Ver más</a>
+</div>
+</div>
+</article>
+<article>
+<div>
+<img src="imgs/lugar3/img1.jpg" alt="Monumento de la Virgen de Quito en El Panecillo">
+<div class="cuerpo-card">
+<h3>El Panecillo</h3>
+<p>Colina emblemática en el corazón de Quito coronada por la escultura de la Virgen de Quito y reconocida por sus vistas panorámicas de la capital.</p>
+<a href="pages/lugar3.html">Ver más</a>
+</div>
+</div>
+</article>
+<article>
+<div>
+<img src="imgs/lugar4/img1.jpg" alt="Ciudad Mitad del Mundo en Quito">
+<div class="cuerpo-card">
+<h3>Mitad del Mundo</h3>
+<p>Complejo turístico al norte de Quito dedicado a la línea ecuatorial y a la memoria de las misiones geodésicas que midieron la latitud terrestre.</p>
+<a href="pages/lugar4.html">Ver más</a>
+</div>
+</div>
+</article>
+<article>
+<div>
+<img src="imgs/lugar5/img1.jpg" alt="TelefériQo de Quito hacia el volcán Pichincha">
+<div class="cuerpo-card">
+<h3>TelefériQo</h3>
+<p>Recorrido en cabina que asciende desde la ciudad hasta las faldas del volcán Rucu Pichincha, con miradores de altura y rutas para caminar.</p>
+<a href="pages/lugar5.html">Ver más</a>
+</div>
+</div>
+</article>
+<article>
+<div>
+<img src="imgs/lugar6/img1.jpg" alt="Parque Itchimbía en Quito">
+<div class="cuerpo-card">
+<h3>Parque Itchimbía</h3>
+<p>Espacio verde ubicado en una loma cercana al centro de Quito, ideal para pasear, contemplar la ciudad y visitar su Centro Cultural.</p>
+<a href="pages/lugar6.html">Ver más</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+</main>
+<footer>
+<p>Estudiante: Nicole Domenica Pincay Mejia</p>
+<p>Carrera: Ingeniería en Sistemas de Información – 2do A</p>
+</footer>
+</body>
+</html>
